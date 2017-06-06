@@ -1,6 +1,6 @@
 _A humble start_
 
-For focus, avoid fiction.
+For focus, avoid fiction and biographies.
 
 - [Structures: Or Why Things Don't Fall Down](https://www.goodreads.com/book/show/245344.Structures)
 - [Vertical: The City from Satellites to Bunkers](https://www.goodreads.com/book/show/32913313-vertical)
