@@ -1,1 +1,1 @@
-The [Infrastructure Club](http://infrastructureclub.co.uk) doesn't have a wiki yet, so I'll start keeping notes here.
+Notes relevant to [Infrastructure Club](http://infrastructureclub.co.uk).
