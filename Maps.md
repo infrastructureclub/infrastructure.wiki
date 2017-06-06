@@ -1,2 +1,3 @@
 - [Open Infrastructure Map](https://openinframap.org/)
 - [Submarine Cable Map](http://www.submarinecablemap.com/)
+- the Delft Oil & Gas Map is defunct, but has a [great list of sources](http://enipedia.tudelft.nl/wiki/Oil_and_Gas_Map)
