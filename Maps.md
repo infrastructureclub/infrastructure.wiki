@@ -1,0 +1,2 @@
+- [Open Infrastructure Map](https://openinframap.org/)
+- [Submarine Cable Map](http://www.submarinecablemap.com/)
