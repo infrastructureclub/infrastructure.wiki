@@ -1,3 +1,5 @@
+See [the map](https://www.google.com/maps/d/edit?mid=1wSGRzmK0rwrPnqdQAtz0p5h_NvKCjgY&usp=sharing)
+
 ## Japan
 
 - [JETRO map](https://www.jetro.go.jp/en/eccj/ind_tourism/)
